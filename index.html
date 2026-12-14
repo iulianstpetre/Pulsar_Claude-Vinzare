@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulsar Social – Strategie și administrare social media pentru IMM-uri</title>
+<meta property="og:title" content="Pulsar Social – Strategie și administrare social media pentru IMM-uri">
+<meta property="og:description" content="Descoperă pachetele START, GROWTH și PULSAR pentru strategie, conținut și administrare social media.">
+<meta property="og:type" content="website">
+<meta name="description" content="Transformă comunicarea digitală într-un proces organizat. Descoperă pachetele START, GROWTH și PULSAR pentru strategie, conținut și administrare social media.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap&subset=latin-ext">
+<style>:root{color-scheme:dark;--bg:#050505;--surface:#161616;--surface-raised:#1F1F1F;--ink:#F5F5F5;--ink-muted:#A6A6A6;--ink-subtle:#8A8A8A;--neon:#B6FF00;--on-neon:#050505;--neon-soft:rgba(182,255,0,0.12);--line:#2A2A2A;--line-strong:#666666;--danger:#FF8A80;--warning:#FFC857;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--space-24:96px;--radius-sm:8px;--radius-btn:12px;--radius-card:20px;--radius-pill:999px;--glow-neon:0 0 0 1px rgba(182,255,0,0.35), 0 12px 40px rgba(182,255,0,0.10);--focus-ring:0 0 0 2px #050505, 0 0 0 4px #B6FF00;--content-max:1200px;--tap-min:48px;--font-display:"Space Grotesk", ui-sans-serif, system-ui, sans-serif;--font-sans:Inter, ui-sans-serif, system-ui, sans-serif;}
+html{scroll-behavior:smooth;scroll-padding-top:110px;background:#050505}*{min-width:0}body{overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.ps-boot{min-height:100vh;display:grid;place-items:center;color:#A6A6A6;font:16px Inter,system-ui,sans-serif}
+500;600&family=Space+Grotesk:wght@500;600;700&display=swap&subset=latin-ext');
+
+/* Pulsar Social — stiluri de componente. Valorile vin din tokens.css (var(--…)). */
+body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.ps, .ps * { box-sizing: border-box; }
+.ps { font-family: var(--font-sans); color: var(--ink); background: var(--bg); }
+.ps h1, .ps h2, .ps h3 { font-family: var(--font-display); margin: 0; color: var(--ink); }
+.ps p { margin: 0; }
+.ps a { color: inherit; }
+.ps-wrap { max-width: var(--content-max); margin: 0 auto; padding: 0 var(--space-6); }
+.ps-pad { padding: var(--space-4); }
+
+/* Focus — vizibil pe orice element interactiv */
+.ps a:focus-visible, .ps button:focus-visible, .ps input:focus-visible, .ps select:focus-visible, .ps textarea:focus-visible, .ps summary:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+
+/* Tipografie */
+.ps-h1 { font-size: clamp(32px, 4.6vw + 8px, 60px); line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; }
+.ps-h2 { font-size: clamp(26px, 2.4vw + 14px, 40px); line-height: 1.12; font-weight: 700; letter-spacing: -0.015em; }
+.ps-h3 { font-size: clamp(20px, 0.6vw + 17px, 24px); line-height: 1.25; font-weight: 600; }
+.ps-eyebrow { font-family: var(--font-display); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--neon); }
+.ps-lead { font-size: 18px; line-height: 1.6; color: var(--ink-muted); }
+.ps-muted { color: var(--ink-muted); }
+.ps-small { font-size: 14px; line-height: 1.55; color: var(--ink-muted); }
+.ps-accent { color: var(--neon); }
+.ps-quote { font-family: var(--font-display); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--ink); }
+.ps-quote .ps-accent, .ps-quote.ps-accent { color: var(--neon); }
+
+/* Logo tipografic (temporar, până la logoul oficial) */
+.ps-logo { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.08em; font-size: 17px; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
+.ps-logo-dot { width: 10px; height: 10px; border-radius: var(--radius-pill); background: var(--neon); box-shadow: 0 0 0 4px var(--neon-soft); }
+
+/* Butoane */
+.ps-btn { font-family: var(--font-sans); font-size: 16px; font-weight: 600; line-height: 1.2; min-height: var(--tap-min); padding: 0 calc(var(--space-6)); border-radius: var(--radius-btn); border: 1px solid transparent; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); cursor: pointer; text-decoration: none; text-align: center; transition: transform .15s ease, background-color .15s ease, border-color .15s ease; }
+.ps-btn-primary, .ps a.ps-btn-primary { background: var(--neon); color: var(--on-neon); }
+.ps-btn-primary:hover { transform: translateY(-1px); box-shadow: var(--glow-neon); }
+.ps-btn-secondary, .ps a.ps-btn-secondary { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+.ps-btn-secondary:hover, .ps a.ps-btn-secondary:hover { border-color: var(--neon); color: var(--neon); }
+.ps-btn-link, .ps a.ps-btn-link { background: none; border: 0; padding: 0; min-height: 0; color: var(--neon); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+.ps-btn-full { width: 100%; }
+.ps-btn[disabled], .ps-btn[aria-disabled="true"] { opacity: .45; cursor: not-allowed; transform: none; box-shadow: none; }
+.ps-btn-row { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+
+/* Antet */
+.ps-header { position: sticky; top: 0; z-index: 20; background: rgba(5,5,5,0.9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.ps-header-in { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); min-height: 68px; }
+.ps-nav { display: flex; gap: var(--space-6); align-items: center; }
+.ps-nav a { color: var(--ink-muted); text-decoration: none; font-size: 15px; font-weight: 500; padding: 6px 2px; border-radius: 6px; }
+.ps-nav a:hover { color: var(--ink); }
+.ps-header .ps-btn { min-height: 42px; padding: 0 var(--space-4); }
+.ps-menu-btn { display: none; background: none; border: 1px solid var(--line-strong); color: var(--ink); border-radius: var(--radius-btn); min-height: 44px; min-width: 44px; cursor: pointer; font: inherit; }
+.ps-mobile-nav { display: none; }
+
+/* Banda mod de testare */
+.ps-testbar { background: var(--warning); color: var(--bg); font-size: 14px; font-weight: 600; text-align: center; padding: 8px var(--space-4); }
+.ps-testbar-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; margin-top: 4px; font-weight: 500; font-size: 13px; }
+.ps .ps-testbar-nav a { color: var(--bg); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Secțiuni */
+.ps-section { padding: calc(var(--space-16) + var(--space-4)) 0; }
+.ps-section-alt { background: linear-gradient(180deg, var(--bg), var(--surface) 40%, var(--bg)); }
+.ps-sh { max-width: 760px; margin-bottom: var(--space-12); display: grid; gap: var(--space-4); }
+.ps-sh-center { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* Hero */
+.ps-hero { padding: var(--space-16) 0 var(--space-24); position: relative; overflow: hidden; }
+.ps-hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-12); align-items: center; }
+.ps-hero-copy { display: grid; gap: var(--space-6); }
+.ps-highlight { border-radius: var(--radius-btn); background: var(--neon-soft); padding: var(--space-3) var(--space-4); font-family: var(--font-display); font-weight: 600; font-size: 18px; color: var(--ink); }
+.ps-highlight b { color: var(--neon); font-weight: 600; }
+.ps-hero-art { width: 100%; aspect-ratio: 560 / 500; }
+.ps-hero-art svg { width: 100%; height: 100%; display: block; }
+.ps-price-note { font-family: var(--font-display); font-weight: 600; font-size: 16px; color: var(--ink); }
+.ps-price-note b { color: var(--neon); }
+
+/* Grile și carduri */
+.ps-grid { display: grid; gap: var(--space-6); }
+.ps-g2 { grid-template-columns: repeat(2, 1fr); }
+.ps-g3 { grid-template-columns: repeat(3, 1fr); }
+.ps-g4 { grid-template-columns: repeat(4, 1fr); }
+.ps-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--space-8); display: grid; gap: var(--space-3); align-content: start; }
+.ps-card:hover { background: var(--surface-raised); }
+.ps-icon { width: 48px; height: 48px; border-radius: 14px; background: var(--neon-soft); color: var(--neon); display: inline-flex; align-items: center; justify-content: center; }
+.ps-icon svg { width: 26px; height: 26px; }
+.ps-pain { display: flex; gap: var(--space-4); align-items: flex-start; padding: var(--space-6); }
+.ps-pain .ps-icon { flex: none; width: 40px; height: 40px; border-radius: 12px; }
+.ps-pain .ps-icon svg { width: 22px; height: 22px; }
+
+/* Spații pentru fotografii (până la imaginile reale) */
+.ps-photo { border-radius: var(--radius-card); border: 1px dashed var(--line-strong); background: radial-gradient(circle at 70% 30%, var(--neon-soft), transparent 55%), var(--surface); min-height: 320px; display: grid; place-items: center; text-align: center; padding: var(--space-8); color: var(--ink-subtle); font-size: 14px; position: relative; overflow: hidden; }
+.ps-photo svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .5; }
+.ps-photo span { position: relative; max-width: 320px; }
+.ps-split { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: center; }
+
+/* Proces */
+.ps-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); position: relative; list-style: none; padding: 0; margin: 0; }
+.ps-steps::before { content: ""; position: absolute; left: 24px; right: 24px; top: 24px; height: 2px; background: linear-gradient(90deg, var(--neon), var(--line) 85%); }
+.ps-step { position: relative; display: grid; gap: var(--space-3); align-content: start; }
+.ps-step-num { width: 48px; height: 48px; border-radius: var(--radius-pill); background: var(--bg); border: 2px solid var(--neon); color: var(--neon); font-family: var(--font-display); font-weight: 700; display: grid; place-items: center; position: relative; }
+.ps-note { margin-top: var(--space-12); font-size: 14px; color: var(--ink-muted); }
+
+/* Pachete */
+.ps-packages { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); align-items: stretch; }
+.ps-pkg { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4); }
+.ps-pkg.is-selected { border-color: var(--neon); box-shadow: var(--glow-neon); }
+.ps-pkg-name { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.14em; font-size: 14px; color: var(--neon); }
+.ps-pkg-price { font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.02em; }
+.ps-pkg-price small { font-family: var(--font-sans); font-size: 15px; font-weight: 500; letter-spacing: 0; color: var(--ink-muted); margin-left: 6px; }
+.ps-pkg-fit { border-top: 1px solid var(--line); padding-top: var(--space-4); display: grid; gap: var(--space-2); }
+.ps-pkg-fit-title { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-subtle); }
+.ps-check { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-2); }
+.ps-check li { display: grid; grid-template-columns: 20px 1fr; gap: var(--space-2); font-size: 15px; color: var(--ink); }
+.ps-check li::before { content: ""; width: 18px; height: 18px; margin-top: 3px; border-radius: var(--radius-pill); background: var(--neon-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%23B6FF00' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat; }
+.ps-check-no li::before { background: rgba(255,138,128,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M6 6l6 6M12 6l-6 6' fill='none' stroke='%23FF8A80' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat; }
+.ps-pkg .ps-btn { margin-top: auto; }
+.ps-after-pkgs { margin-top: var(--space-8); text-align: center; display: grid; gap: var(--space-3); justify-items: center; }
+
+/* Tabel comparativ */
+.ps-table-wrap { margin-top: var(--space-12); overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-card); }
+.ps-table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 15px; }
+.ps-table caption { text-align: left; padding: var(--space-6) var(--space-6) var(--space-2); font-family: var(--font-display); font-weight: 600; font-size: 20px; }
+.ps-table th, .ps-table td { padding: 14px var(--space-6); border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.ps-table thead th { font-family: var(--font-display); color: var(--neon); letter-spacing: .1em; font-size: 13px; }
+.ps-table tbody th { font-weight: 500; color: var(--ink); }
+.ps-tbd { color: var(--ink-subtle); font-style: italic; }
+
+/* Etichetă */
+.ps-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: var(--radius-pill); background: var(--neon-soft); color: var(--neon); }
+.ps-tag-warn { background: rgba(255,200,87,.14); color: var(--warning); }
+.ps-tag-danger { background: rgba(255,138,128,.14); color: var(--danger); }
+
+/* Acordeon */
+.ps-acc { display: grid; gap: var(--space-3); max-width: 860px; margin: 0 auto; }
+.ps-acc-item { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.ps-acc-btn { width: 100%; background: none; border: 0; color: var(--ink); font-family: var(--font-display); font-weight: 600; font-size: 18px; text-align: left; padding: var(--space-6); min-height: var(--tap-min); display: flex; justify-content: space-between; gap: var(--space-4); align-items: center; cursor: pointer; border-radius: 16px; }
+.ps-acc-sign { flex: none; width: 28px; height: 28px; border-radius: var(--radius-pill); border: 1px solid var(--line-strong); display: grid; place-items: center; color: var(--neon); font-family: var(--font-sans); }
+.ps-acc-panel { padding: 0 var(--space-6) var(--space-6); color: var(--ink-muted); }
+
+/* Formulare */
+.ps-form { display: grid; gap: var(--space-4); }
+.ps-field { display: grid; gap: var(--space-2); }
+.ps-label { font-size: 14px; font-weight: 500; color: var(--ink); }
+.ps-label .ps-req { color: var(--neon); margin-left: 2px; }
+.ps-label .ps-opt { color: var(--ink-subtle); font-weight: 400; }
+.ps-input { width: 100%; min-height: var(--tap-min); padding: 12px 14px; border-radius: var(--radius-btn); border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); font: inherit; font-size: 16px; }
+.ps-input::placeholder { color: var(--ink-subtle); }
+textarea.ps-input { min-height: 112px; resize: vertical; }
+.ps-input[aria-invalid="true"] { border-color: var(--danger); }
+.ps-hint { font-size: 13px; color: var(--ink-subtle); }
+.ps-error { font-size: 14px; color: var(--danger); }
+.ps-checkbox { display: grid; grid-template-columns: 24px 1fr; gap: var(--space-3); align-items: start; font-size: 15px; color: var(--ink-muted); }
+.ps-checkbox input { width: 22px; height: 22px; margin: 2px 0 0; accent-color: #B6FF00; }
+.ps-success { border: 1px solid var(--neon); background: var(--neon-soft); border-radius: var(--radius-btn); padding: var(--space-4); color: var(--ink); }
+.ps-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--space-8); }
+
+/* Verificare comandă */
+.ps-order { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--space-8); align-items: start; }
+.ps-dl { display: grid; grid-template-columns: 1fr auto; gap: 0; margin: 0; }
+.ps-dl dt, .ps-dl dd { margin: 0; padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.ps-dl dt { color: var(--ink-muted); }
+.ps-dl dd { text-align: right; color: var(--ink); font-weight: 500; }
+.ps-pkg-switch { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.ps-pkg-switch button { font: inherit; font-size: 14px; font-weight: 600; letter-spacing: .08em; min-height: 40px; padding: 0 var(--space-4); border-radius: var(--radius-pill); border: 1px solid var(--line-strong); background: transparent; color: var(--ink-muted); cursor: pointer; }
+.ps-pkg-switch button[aria-pressed="true"] { border-color: var(--neon); color: var(--neon); background: var(--neon-soft); }
+
+/* Stare plată */
+.ps-status { max-width: 640px; margin: 0 auto; text-align: center; display: grid; gap: var(--space-4); justify-items: center; }
+.ps-status-icon { width: 72px; height: 72px; border-radius: var(--radius-pill); display: grid; place-items: center; }
+.ps-status-icon svg { width: 34px; height: 34px; }
+
+/* CTA final */
+.ps-final { position: relative; overflow: hidden; border-radius: 28px; border: 1px solid var(--line); background: var(--surface); padding: var(--space-16) var(--space-12); text-align: center; display: grid; gap: var(--space-4); justify-items: center; }
+.ps-final > svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ps-final > *:not(svg) { position: relative; }
+
+/* Calificare */
+.ps-fit-col { display: grid; gap: var(--space-4); }
+
+/* Subsol */
+.ps-footer { border-top: 1px solid var(--line); padding: var(--space-12) 0 var(--space-8); }
+.ps-footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: var(--space-8); }
+.ps-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-2); }
+.ps-footer a { color: var(--ink-muted); text-decoration: none; font-size: 15px; }
+.ps-footer a:hover { color: var(--ink); }
+.ps-legal { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-subtle); }
+
+/* Portofoliu demonstrativ */
+.ps-demo { aspect-ratio: 4 / 5; border-radius: 16px; background: var(--bg); border: 1px solid var(--line); padding: var(--space-4); display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-3); }
+.ps-demo-media { border-radius: 12px; background: radial-gradient(circle at 30% 30%, rgba(182,255,0,.25), transparent 60%), var(--surface-raised); }
+.ps-demo-line { height: 8px; border-radius: var(--radius-pill); background: var(--line); }
+
+@media (max-width: 960px) {
+  .ps-hero-grid, .ps-split, .ps-order { grid-template-columns: 1fr; }
+  .ps-g4, .ps-steps { grid-template-columns: repeat(2, 1fr); }
+  .ps-steps::before { display: none; }
+  .ps-packages, .ps-g3 { grid-template-columns: 1fr; }
+  .ps-footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .ps-wrap { padding: 0 var(--space-4); }
+  .ps-section { padding: var(--space-12) 0; }
+  .ps-hero { padding: var(--space-8) 0 var(--space-12); }
+  .ps-nav, .ps-header .ps-header-cta { display: none; }
+  .ps-menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+  .ps-mobile-nav.is-open { display: grid; gap: var(--space-2); padding: var(--space-4); border-top: 1px solid var(--line); }
+  .ps-mobile-nav a { padding: 12px 4px; color: var(--ink); text-decoration: none; font-weight: 500; }
+  .ps-g2, .ps-g4, .ps-steps, .ps-footer-grid { grid-template-columns: 1fr; }
+  .ps-card, .ps-pkg, .ps-panel { padding: var(--space-6); }
+  .ps-final { padding: var(--space-12) var(--space-6); }
+  .ps-btn { width: 100%; }
+  .ps-header .ps-btn, .ps-btn-link { width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ps * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<div id="root"><div class="ps-boot">Pulsar Social – se încarcă pagina…</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+/* @ds-bundle: {"format":4,"namespace":"Pulsar","components":[{"name":"Logo"},{"name":"Button"},{"name":"Icon"},{"name":"SectionHeader"},{"name":"Header"},{"name":"TestModeBanner"},{"name":"Hero"},{"name":"FeatureCard"},{"name":"ProcessSteps"},{"name":"PackageCard"},{"name":"ComparisonTable"},{"name":"Accordion"},{"name":"Field"},{"name":"ConsultationForm"},{"name":"OrderReview"},{"name":"PaymentStatus"},{"name":"OnboardingForm"},{"name":"Footer"},{"name":"SalesPage"}]} */
+(function () {
+  var React = window.React;
+  var h = React.createElement, useState = React.useState, useEffect = React.useEffect, Fragment = React.Fragment;
+
+  function cx() { return Array.prototype.filter.call(arguments, Boolean).join(' '); }
+
+  /* Evenimente de conversie: pregătite pentru un strat de analiză (dataLayer). purchase se trimite DOAR de server, după confirmarea Stripe. */
+  function track(name, data) {
+    try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: name }, data || {})); } catch (e) {}
+  }
+
+  /* ---------- Date confirmate din brief ---------- */
+  var PACKAGES = [
+    { id: 'start', name: 'START', price: 1000, priceLabel: '1.000', title: 'Construiește o prezență constantă.',
+      description: 'Pentru afacerile care au nevoie de o comunicare digitală de bază, organizată și profesionistă.',
+      fit: ['Vrei să începi să comunici constant.', 'Dorești să reduci improvizația.', 'Ai nevoie de o prezență online organizată.', 'Vrei să construiești o bază pentru dezvoltarea ulterioară.'],
+      cta: 'Începe cu START' },
+    { id: 'growth', name: 'GROWTH', price: 3000, priceLabel: '3.000', title: 'Construiește o strategie de creștere.',
+      description: 'Pentru companiile care doresc strategie, conținut personalizat și administrare constantă.',
+      fit: ['Ai deja o prezență în social media.', 'Vrei să depășești o perioadă de stagnare.', 'Ai nevoie de conținut adaptat afacerii.', 'Dorești să construiești o audiență relevantă.'],
+      cta: 'Începe cu GROWTH' },
+    { id: 'pulsar', name: 'PULSAR', price: 5000, priceLabel: '5.000', title: 'Un partener complet pentru comunicarea digitală.',
+      description: 'Pentru companiile care au nevoie de strategie, producție de conținut, administrare și analiză, integrate într-un singur proces.',
+      fit: ['Dorești să delegi gestionarea comunicării digitale.', 'Ai nevoie de o abordare strategică și operațională integrată.', 'Vrei să urmărești rezultatele și să ajustezi direcția.', 'Cauți un partener specializat.'],
+      cta: 'Începe cu PULSAR' }
+  ];
+  var TBD = 'De confirmat';
+  /* Tabel comparativ configurabil: completați valorile când sunt confirmate. null = neconfirmat. */
+  var COMPARISON = [
+    { label: 'Strategie', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Număr de postări', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Număr de materiale video', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Platforme administrate', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Administrare', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Analiză', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Frecvența raportării', values: { start: null, growth: null, pulsar: null } },
+    { label: 'Nivelul suportului', values: { start: null, growth: null, pulsar: null } }
+  ];
+
+  /* ---------- Primitive ---------- */
+  function Logo(p) {
+    p = p || {};
+    return h('a', { className: 'ps-logo', href: p.href || '#top', 'aria-label': 'Pulsar Social — începutul paginii' },
+      h('span', { className: 'ps-logo-dot', 'aria-hidden': 'true' }), 'PULSAR SOCIAL');
+  }
+
+  function Button(p) {
+    var variant = p.variant || 'primary';
+    var cls = cx('ps-btn', 'ps-btn-' + variant, p.full && 'ps-btn-full', p.className);
+    var rest = { className: cls, onClick: p.onClick, 'aria-label': p.ariaLabel, disabled: p.disabled, type: p.href ? undefined : (p.type || 'button') };
+    if (p.href) { rest.href = p.href; return h('a', rest, p.children); }
+    return h('button', rest, p.children);
+  }
+
+  var ICONS = {
+    strategy: [h('circle', { key: 1, cx: 12, cy: 12, r: 9 }), h('circle', { key: 2, cx: 12, cy: 12, r: 4.5 }), h('path', { key: 3, d: 'M12 12l6-6M15 6h3v3' })],
+    content: [h('rect', { key: 1, x: 4, y: 3, width: 16, height: 18, rx: 3 }), h('path', { key: 2, d: 'M8 8h8M8 12h8M8 16h5' })],
+    admin: [h('rect', { key: 1, x: 3.5, y: 5, width: 17, height: 15, rx: 3 }), h('path', { key: 2, d: 'M3.5 10h17M8 3v4M16 3v4M8 14h2M12 14h4' })],
+    analysis: [h('path', { key: 1, d: 'M4 20V4M4 20h16' }), h('path', { key: 2, d: 'M8 16v-4M12 16V8M16 16v-6' })],
+    clock: [h('circle', { key: 1, cx: 12, cy: 12, r: 9 }), h('path', { key: 2, d: 'M12 7v5l3 2' })],
+    idea: [h('path', { key: 1, d: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z' })],
+    mirror: [h('rect', { key: 1, x: 3, y: 4, width: 18, height: 12, rx: 2 }), h('path', { key: 2, d: 'M8 20h8M12 16v4' })],
+    question: [h('circle', { key: 1, cx: 12, cy: 12, r: 9 }), h('path', { key: 2, d: 'M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01' })],
+    flat: [h('path', { key: 1, d: 'M3 15c3 0 3-3 6-3s3 3 6 3 3-3 6-3' }), h('path', { key: 2, d: 'M3 20h18' })],
+    people: [h('circle', { key: 1, cx: 9, cy: 8, r: 3 }), h('path', { key: 2, d: 'M3 19c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5.5a3 3 0 0 1 0 5M18 14c2 .6 3 2.2 3 5' })],
+    time: [h('path', { key: 1, d: 'M12 3v3M12 18v3M3 12h3M18 12h3' }), h('circle', { key: 2, cx: 12, cy: 12, r: 5 })],
+    align: [h('path', { key: 1, d: 'M4 6h16M4 12h10M4 18h16' })],
+    pulse: [h('path', { key: 1, d: 'M3 12h4l2-5 4 10 2-5h6' })],
+    target: [h('circle', { key: 1, cx: 12, cy: 12, r: 9 }), h('circle', { key: 2, cx: 12, cy: 12, r: 5 }), h('circle', { key: 3, cx: 12, cy: 12, r: 1 })],
+    card: [h('rect', { key: 1, x: 3, y: 5, width: 18, height: 14, rx: 3 }), h('path', { key: 2, d: 'M3 10h18M7 15h4' })],
+    mail: [h('rect', { key: 1, x: 3, y: 5, width: 18, height: 14, rx: 3 }), h('path', { key: 2, d: 'M4 7l8 6 8-6' })],
+    form: [h('rect', { key: 1, x: 5, y: 3, width: 14, height: 18, rx: 3 }), h('path', { key: 2, d: 'M9 8h6M9 12h6M9 16h3' })],
+    check: [h('path', { key: 1, d: 'M5 12.5l4.5 4.5L19 7.5' })],
+    cross: [h('path', { key: 1, d: 'M6 6l12 12M18 6L6 18' })],
+    hourglass: [h('path', { key: 1, d: 'M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9' })]
+  };
+  function Icon(p) {
+    return h('svg', { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': 'true', focusable: 'false' }, ICONS[p.name] || ICONS.pulse);
+  }
+
+  function SectionHeader(p) {
+    return h('div', { className: cx('ps-sh', p.center && 'ps-sh-center') },
+      p.eyebrow ? h('p', { className: 'ps-eyebrow' }, p.eyebrow) : null,
+      h('h2', { className: 'ps-h2', id: p.id }, p.title),
+      p.intro ? h('p', { className: 'ps-lead' }, p.intro) : null);
+  }
+
+  var FLOW_LINKS = [['verificare', 'Verificare comandă'], ['plata-confirmata', 'Plată confirmată'], ['plata-in-asteptare', 'Plată în așteptare'], ['plata-esuata', 'Plată eșuată'], ['plata-anulata', 'Plată anulată'], ['initiere', 'Formular de inițiere']];
+  function TestModeBanner(p) {
+    p = p || {};
+    return h('div', { className: 'ps-testbar', role: 'status' }, 'Mod de testare – nu se efectuează plăți reale.',
+      p.links ? h('nav', { className: 'ps-testbar-nav', 'aria-label': 'Paginile fluxului de plată (previzualizare)' }, 'Paginile fluxului: ',
+        FLOW_LINKS.map(function (l) { return h('a', { key: l[0], href: '#' + l[0] }, l[1]); })) : null);
+  }
+
+  /* ---------- Antet ---------- */
+  var NAV = [['Servicii', '#servicii'], ['Cum lucrăm', '#proces'], ['Pachete', '#pachete'], ['Întrebări frecvente', '#intrebari']];
+  function Header() {
+    var s = useState(false), open = s[0], setOpen = s[1];
+    return h('header', { className: 'ps-header' },
+      h('div', { className: 'ps-wrap ps-header-in' },
+        h(Logo, null),
+        h('nav', { className: 'ps-nav', 'aria-label': 'Navigare principală' }, NAV.map(function (n) { return h('a', { key: n[1], href: n[1] }, n[0]); })),
+        h('div', { className: 'ps-btn-row' },
+          h(Button, { href: '#pachete', className: 'ps-header-cta', onClick: function () { track('view_packages', { source: 'header' }); } }, 'Alege pachetul'),
+          h('button', { className: 'ps-menu-btn', 'aria-expanded': open ? 'true' : 'false', 'aria-controls': 'ps-mnav', onClick: function () { setOpen(!open); } }, open ? 'Închide' : 'Meniu'))),
+      h('nav', { id: 'ps-mnav', className: cx('ps-mobile-nav', open && 'is-open'), 'aria-label': 'Navigare mobil' },
+        NAV.map(function (n) { return h('a', { key: n[1], href: n[1], onClick: function () { setOpen(false); } }, n[0]); }),
+        h(Button, { href: '#pachete', onClick: function () { setOpen(false); } }, 'Alege pachetul')));
+  }
+
+  /* ---------- Hero ---------- */
+  function HeroArt() {
+    /* Compoziție: telefon cu postări, calendar editorial, panou demonstrativ de analiză, orbite care le leagă. Fără cifre. */
+    var N = '#B6FF00', S = '#161616', R = '#1F1F1F', L = '#2A2A2A', I = '#F5F5F5', M = '#666666';
+    return h('svg', { viewBox: '0 0 560 500', role: 'img', 'aria-label': 'Ilustrație: un telefon cu postări, un calendar editorial și un panou de analiză, conectate prin orbite – sistemul de comunicare digitală.' },
+      h('ellipse', { cx: 280, cy: 250, rx: 250, ry: 150, fill: 'none', stroke: L, strokeWidth: 1.5 }),
+      h('ellipse', { cx: 280, cy: 250, rx: 200, ry: 220, fill: 'none', stroke: L, strokeWidth: 1.5, transform: 'rotate(-28 280 250)' }),
+      h('path', { d: 'M20 400 C 120 340, 200 460, 300 400 S 480 340, 545 380', fill: 'none', stroke: N, strokeOpacity: .5, strokeWidth: 2 }),
+      h('path', { d: 'M20 420 C 120 360, 200 480, 300 420 S 480 360, 545 400', fill: 'none', stroke: N, strokeOpacity: .2, strokeWidth: 2 }),
+      /* calendar */
+      h('g', { transform: 'translate(24 60)' },
+        h('rect', { width: 190, height: 170, rx: 18, fill: S, stroke: L }),
+        h('rect', { x: 18, y: 18, width: 70, height: 10, rx: 5, fill: I, opacity: .85 }),
+        [0, 1, 2, 3].map(function (r) { return [0, 1, 2, 3, 4].map(function (c) {
+          var on = (r * 5 + c) % 3 === 0;
+          return h('rect', { key: r + '-' + c, x: 18 + c * 32, y: 46 + r * 28, width: 24, height: 20, rx: 6, fill: on ? N : R, opacity: on ? .9 : 1 });
+        }); })),
+      /* panou analiză */
+      h('g', { transform: 'translate(330 290)' },
+        h('rect', { width: 210, height: 150, rx: 18, fill: S, stroke: L }),
+        h('rect', { x: 18, y: 18, width: 90, height: 10, rx: 5, fill: I, opacity: .85 }),
+        [38, 62, 50, 82, 70, 96].map(function (v, i) { return h('rect', { key: i, x: 22 + i * 30, y: 128 - v, width: 18, height: v, rx: 5, fill: i === 5 ? N : M, opacity: i === 5 ? 1 : .55 }); }),
+        h('path', { d: 'M18 130h174', stroke: L })),
+      /* telefon */
+      h('g', { transform: 'translate(205 40)' },
+        h('rect', { width: 150, height: 300, rx: 28, fill: '#0B0B0B', stroke: M, strokeWidth: 1.5 }),
+        h('rect', { x: 55, y: 12, width: 40, height: 6, rx: 3, fill: L }),
+        [0, 1].map(function (i) { return h('g', { key: i, transform: 'translate(14 ' + (32 + i * 128) + ')' },
+          h('rect', { width: 122, height: 116, rx: 14, fill: S }),
+          h('circle', { cx: 16, cy: 16, r: 7, fill: i ? M : N }),
+          h('rect', { x: 30, y: 12, width: 50, height: 8, rx: 4, fill: L }),
+          h('rect', { x: 10, y: 32, width: 102, height: 52, rx: 10, fill: R }),
+          h('circle', { cx: 61, cy: 58, r: 14, fill: 'none', stroke: N, strokeOpacity: i ? .35 : .8, strokeWidth: 2 }),
+          h('rect', { x: 10, y: 94, width: 80, height: 7, rx: 3.5, fill: L })); })),
+      /* noduri orbitale */
+      h('circle', { cx: 214, cy: 150, r: 6, fill: N }), h('circle', { cx: 355, cy: 300, r: 6, fill: N }),
+      h('circle', { cx: 500, cy: 170, r: 5, fill: N, opacity: .6 }), h('circle', { cx: 70, cy: 320, r: 4, fill: N, opacity: .5 }));
+  }
+
+  function Hero(p) {
+    p = p || {};
+    return h('section', { className: 'ps-hero', 'aria-labelledby': 'hero-title' },
+      h('div', { className: 'ps-wrap ps-hero-grid' },
+        h('div', { className: 'ps-hero-copy' },
+          h('p', { className: 'ps-eyebrow' }, 'STRATEGIE · CONȚINUT · ADMINISTRARE'),
+          h('h1', { className: 'ps-h1', id: 'hero-title' }, 'Transformă social media într-un sistem de comunicare care susține creșterea afacerii tale.'),
+          h('p', { className: 'ps-lead', style: { color: 'var(--ink)' } }, 'Un plan bun are nevoie și de execuție constantă.'),
+          h('p', { className: 'ps-muted' }, 'Pulsar Social ajută antreprenorii și companiile mici și medii să construiască o prezență online relevantă, prin strategie, conținut personalizat și administrare constantă.'),
+          h('p', { className: 'ps-highlight' }, 'Tu conduci afacerea. ', h('b', null, 'Noi menținem ritmul comunicării.')),
+          h('div', { style: { display: 'grid', gap: '12px' } },
+            h('div', null, h(Button, { href: '#pachete', onClick: function () { track('view_packages', { source: 'hero' }); } }, 'Alege pachetul potrivit afacerii tale')),
+            h('p', { className: 'ps-small' }, 'Compară cele trei pachete Pulsar Social, selectează nivelul de colaborare potrivit și finalizează plata online. După confirmarea plății, vei primi prin e-mail instrucțiunile necesare pentru începerea colaborării.'),
+            h('p', { className: 'ps-price-note' }, 'Pachete începând de la ', h('b', null, '1.000 RON/lună'), '.'),
+            h('p', { className: 'ps-small' }, 'Nu ești sigur ce pachet să alegi? ', h('a', { className: 'ps-btn-link', href: '#discutie' }, 'Solicită o discuție.')))),
+        h('div', { className: 'ps-hero-art' }, h(HeroArt))));
+  }
+
+  function FeatureCard(p) {
+    return h('article', { className: 'ps-card' },
+      p.icon ? h('span', { className: 'ps-icon' }, h(Icon, { name: p.icon })) : null,
+      h('h3', { className: 'ps-h3' }, p.title),
+      p.text ? h('p', { className: 'ps-muted' }, p.text) : null);
+  }
+
+  function ProcessSteps(p) {
+    return h('ol', { className: 'ps-steps' }, p.steps.map(function (s, i) {
+      return h('li', { key: i, className: 'ps-step' },
+        h('span', { className: 'ps-step-num', 'aria-hidden': 'true' }, s.icon ? h('span', { style: { width: 22, height: 22, display: 'block' } }, h(Icon, { name: s.icon })) : (s.num || ('0' + (i + 1)))),
+        h('h3', { className: 'ps-h3' }, h('span', { className: 'ps-accent' }, (s.num || ('0' + (i + 1))) + ' – '), s.title),
+        s.text ? h('p', { className: 'ps-muted' }, s.text) : null);
+    }));
+  }
+
+  function PackageCard(p) {
+    var k = p.pkg;
+    return h('article', { className: cx('ps-pkg', p.selected && 'is-selected'), 'aria-labelledby': 'pkg-' + k.id },
+      h('p', { className: 'ps-pkg-name', id: 'pkg-' + k.id }, 'PACHETUL ' + k.name),
+      h('p', { className: 'ps-pkg-price' }, k.priceLabel + ' RON', h('small', null, '/lună')),
+      h('h3', { className: 'ps-h3' }, k.title),
+      h('p', { className: 'ps-muted' }, k.description),
+      h('div', { className: 'ps-pkg-fit' },
+        h('p', { className: 'ps-pkg-fit-title' }, 'Potrivit dacă'),
+        h('ul', { className: 'ps-check' }, k.fit.map(function (f, i) { return h('li', { key: i }, f); }))),
+      h(Button, { full: true, onClick: function () { track('select_package', { package: k.id, value: k.price, currency: 'RON' }); p.onSelect && p.onSelect(k.id); } }, k.cta));
+  }
+
+  function ComparisonTable(p) {
+    var rows = p.rows || COMPARISON, pk = p.packages || PACKAGES;
+    return h('div', { className: 'ps-table-wrap', role: 'region', 'aria-label': 'Tabel comparativ al pachetelor', tabIndex: 0 },
+      h('table', { className: 'ps-table' },
+        h('caption', null, 'Comparația pachetelor', h('span', { className: 'ps-small', style: { display: 'block', fontFamily: 'var(--font-sans)', fontWeight: 400, marginTop: 4 } }, 'Valorile se afișează după confirmarea livrabilelor exacte pentru fiecare pachet.')),
+        h('thead', null, h('tr', null, h('th', { scope: 'col' }, h('span', { className: 'ps-small' }, 'Caracteristică')), pk.map(function (k) { return h('th', { key: k.id, scope: 'col' }, k.name); }))),
+        h('tbody', null, rows.map(function (r) {
+          return h('tr', { key: r.label }, h('th', { scope: 'row' }, r.label), pk.map(function (k) {
+            var v = r.values[k.id];
+            return h('td', { key: k.id, className: v == null ? 'ps-tbd' : undefined }, v == null ? TBD : v);
+          }));
+        }))));
+  }
+
+  function Accordion(p) {
+    var s = useState(p.defaultOpen == null ? -1 : p.defaultOpen), open = s[0], setOpen = s[1];
+    return h('div', { className: 'ps-acc' }, p.items.map(function (it, i) {
+      var isOpen = open === i, bid = (p.idPrefix || 'faq') + '-b' + i, pid = (p.idPrefix || 'faq') + '-p' + i;
+      return h('div', { key: i, className: 'ps-acc-item' },
+        h('h3', { style: { margin: 0 } }, h('button', { className: 'ps-acc-btn', id: bid, 'aria-expanded': isOpen ? 'true' : 'false', 'aria-controls': pid, onClick: function () { setOpen(isOpen ? -1 : i); } },
+          h('span', null, it.q), h('span', { className: 'ps-acc-sign', 'aria-hidden': 'true' }, isOpen ? '−' : '+'))),
+        h('div', { className: 'ps-acc-panel', id: pid, role: 'region', 'aria-labelledby': bid, hidden: !isOpen }, it.a));
+    }));
+  }
+
+  /* ---------- Formulare ---------- */
+  function Field(p) {
+    var id = p.id || ('f-' + p.name), errId = id + '-err', hintId = id + '-hint';
+    var common = { id: id, name: p.name, className: 'ps-input', value: p.value, onChange: p.onChange, required: p.required, 'aria-invalid': p.error ? 'true' : undefined,
+      'aria-describedby': [p.hint && hintId, p.error && errId].filter(Boolean).join(' ') || undefined, autoComplete: p.autoComplete, placeholder: p.placeholder };
+    var control;
+    if (p.type === 'textarea') control = h('textarea', common);
+    else if (p.type === 'select') control = h('select', common, (p.options || []).map(function (o) { return h('option', { key: o.value, value: o.value }, o.label); }));
+    else control = h('input', Object.assign({ type: p.type || 'text', accept: p.accept }, common));
+    return h('div', { className: 'ps-field' },
+      h('label', { className: 'ps-label', htmlFor: id }, p.label, p.required ? h('span', { className: 'ps-req', 'aria-hidden': 'true' }, ' *') : h('span', { className: 'ps-opt' }, ' (opțional)')),
+      control,
+      p.hint ? h('p', { className: 'ps-hint', id: hintId }, p.hint) : null,
+      p.error ? h('p', { className: 'ps-error', id: errId, role: 'alert' }, p.error) : null);
+  }
+
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function useForm(initial) {
+    var s = useState(initial), v = s[0], setV = s[1];
+    var e = useState({}), err = e[0], setErr = e[1];
+    function bind(name) { return { name: name, value: v[name], error: err[name], onChange: function (ev) { var o = Object.assign({}, v); o[name] = ev.target.type === 'checkbox' ? ev.target.checked : ev.target.value; setV(o); } }; }
+    return { v: v, setV: setV, err: err, setErr: setErr, bind: bind };
+  }
+
+  var PKG_OPTIONS = [{ value: '', label: 'Alege un pachet' }, { value: 'start', label: 'START – 1.000 RON/lună' }, { value: 'growth', label: 'GROWTH – 3.000 RON/lună' }, { value: 'pulsar', label: 'PULSAR – 5.000 RON/lună' }, { value: 'nesigur', label: 'Nu știu încă' }];
+
+  function ConsultationForm(p) {
+    p = p || {};
+    var f = useForm({ nume: '', email: '', companie: '', pachet: p.defaultPackage || '', mesaj: '' });
+    var d = useState(false), done = d[0], setDone = d[1];
+    function submit(ev) {
+      ev.preventDefault();
+      var er = {};
+      if (!f.v.nume.trim()) er.nume = 'Completează numele și prenumele.';
+      if (!EMAIL_RE.test(f.v.email.trim())) er.email = 'Introdu o adresă de e-mail validă, de forma nume@firma.ro.';
+      if (!f.v.companie.trim()) er.companie = 'Completează denumirea companiei.';
+      if (!f.v.pachet) er.pachet = 'Alege pachetul de interes sau „Nu știu încă”.';
+      f.setErr(er);
+      if (Object.keys(er).length) return;
+      track('consultation_requested', { package: f.v.pachet });
+      setDone(true); /* Înregistrarea reală se face pe server (tabela „Solicitări de discuție”). */
+    }
+    if (done) return h('div', { className: 'ps-success', role: 'status' }, 'Solicitarea ta a fost înregistrată. Echipa Pulsar Social te va contacta pentru stabilirea unei discuții.');
+    return h('form', { className: 'ps-form', noValidate: true, onSubmit: submit, 'aria-label': 'Solicită o discuție' },
+      h('div', { className: 'ps-grid ps-g2' }, h(Field, Object.assign({ label: 'Nume și prenume', required: true, autoComplete: 'name' }, f.bind('nume'))), h(Field, Object.assign({ label: 'E-mail', type: 'email', required: true, autoComplete: 'email' }, f.bind('email')))),
+      h('div', { className: 'ps-grid ps-g2' }, h(Field, Object.assign({ label: 'Companie', required: true, autoComplete: 'organization' }, f.bind('companie'))), h(Field, Object.assign({ label: 'Pachet de interes', type: 'select', required: true, options: PKG_OPTIONS }, f.bind('pachet')))),
+      h(Field, Object.assign({ label: 'Mesaj', type: 'textarea' }, f.bind('mesaj'))),
+      h('div', null, h(Button, { type: 'submit' }, 'Solicită o discuție')));
+  }
+
+  function OrderReview(p) {
+    var sel = useState(p.packageId || 'growth'), pid = sel[0], setPid = sel[1];
+    var k = PACKAGES.filter(function (x) { return x.id === pid; })[0];
+    var f = useForm({ nume: '', email: '', companie: '', tara: 'RO', cif: '', adresa: '', termeni: false, marketing: false });
+    var st = useState(null), msg = st[0], setMsg = st[1];
+    function submit(ev) {
+      ev.preventDefault();
+      var er = {};
+      if (!f.v.nume.trim()) er.nume = 'Completează numele și prenumele.';
+      if (!EMAIL_RE.test(f.v.email.trim())) er.email = 'Introdu o adresă de e-mail validă, de forma nume@firma.ro.';
+      if (!f.v.companie.trim()) er.companie = 'Completează denumirea companiei.';
+      if (!f.v.cif.trim()) er.cif = 'Completează codul fiscal al companiei.';
+      if (!f.v.adresa.trim()) er.adresa = 'Completează adresa de facturare.';
+      if (!f.v.termeni) er.termeni = 'Pentru a continua, bifează acceptarea termenilor și condițiilor.';
+      f.setErr(er);
+      if (Object.keys(er).length) { setMsg(null); return; }
+      track('begin_checkout', { package: k.id, value: k.price, currency: 'RON' });
+      /* Aici serverul creează sesiunea Stripe Checkout (preț validat pe server) și redirecționează. Nu se simulează nicio plată. */
+      setMsg('Datele sunt complete. Plata online nu este încă activă: administratorul trebuie să conecteze Stripe în mediul de testare. Nu s-a efectuat nicio debitare.');
+    }
+    var tc = f.bind('termeni'), mk = f.bind('marketing');
+    return h('section', { className: 'ps-section', 'aria-labelledby': 'order-title', style: { paddingTop: 48 } },
+      h('div', { className: 'ps-wrap' },
+        p.onBack ? h('p', { style: { marginBottom: 24 } }, h('button', { className: 'ps-btn ps-btn-link', onClick: p.onBack }, '← Înapoi la pachete')) : null,
+        h('div', { className: 'ps-sh' }, h('p', { className: 'ps-eyebrow' }, 'VERIFICAREA COMENZII'), h('h2', { className: 'ps-h2', id: 'order-title' }, 'Verifică pachetul și condițiile înainte de plată.')),
+        h('div', { className: 'ps-order' },
+          h('div', { className: 'ps-panel', style: { display: 'grid', gap: 20 } },
+            h('div', { style: { display: 'grid', gap: 10 } }, h('p', { className: 'ps-label' }, 'Pachetul selectat'),
+              h('div', { className: 'ps-pkg-switch', role: 'group', 'aria-label': 'Schimbă pachetul' }, PACKAGES.map(function (x) {
+                return h('button', { key: x.id, type: 'button', 'aria-pressed': x.id === pid ? 'true' : 'false', onClick: function () { setPid(x.id); track('select_package', { package: x.id, source: 'checkout' }); } }, x.name);
+              }))),
+            h('div', null, h('h3', { className: 'ps-h3' }, 'Pulsar Social ' + k.name), h('p', { className: 'ps-muted', style: { marginTop: 6 } }, k.description)),
+            h('dl', { className: 'ps-dl' },
+              h('dt', null, 'Preț lunar'), h('dd', null, k.priceLabel + ' RON/lună'),
+              h('dt', null, 'Servicii incluse'), h('dd', { className: 'ps-tbd' }, TBD),
+              h('dt', null, 'TVA aplicabil'), h('dd', { className: 'ps-tbd' }, TBD),
+              h('dt', null, 'Suma totală'), h('dd', { className: 'ps-tbd' }, TBD + ' (după tratamentul TVA)'),
+              h('dt', null, 'Frecvența facturării'), h('dd', { className: 'ps-tbd' }, TBD),
+              h('dt', null, 'Modelul de plată'), h('dd', null, 'Plată online, prin Stripe'),
+              h('dt', null, 'Reînnoire'), h('dd', { className: 'ps-tbd' }, TBD),
+              h('dt', null, 'Anulare'), h('dd', { className: 'ps-tbd' }, TBD),
+              h('dt', null, 'Durata contractuală'), h('dd', { className: 'ps-tbd' }, TBD),
+              h('dt', null, 'Începerea serviciilor'), h('dd', null, 'După confirmarea plății și formularul de inițiere')),
+            h('p', { className: 'ps-small' }, 'Înainte de activarea plăților reale, aici se afișează suma exactă datorată și natura eventualelor debitări recurente.')),
+          h('form', { className: 'ps-panel ps-form', noValidate: true, onSubmit: submit, 'aria-label': 'Date de facturare' },
+            h('h3', { className: 'ps-h3' }, 'Date de facturare'),
+            h(Field, Object.assign({ label: 'Nume și prenume', required: true, autoComplete: 'name' }, f.bind('nume'))),
+            h(Field, Object.assign({ label: 'E-mail', type: 'email', required: true, autoComplete: 'email', hint: 'Aici primești confirmarea și instrucțiunile de inițiere.' }, f.bind('email'))),
+            h(Field, Object.assign({ label: 'Denumirea companiei', required: true, autoComplete: 'organization' }, f.bind('companie'))),
+            h(Field, Object.assign({ label: 'Țara de facturare', type: 'select', required: true, options: [{ value: 'RO', label: 'România' }, { value: 'MD', label: 'Republica Moldova' }] }, f.bind('tara'))),
+            h(Field, Object.assign({ label: f.v.tara === 'MD' ? 'Cod fiscal (IDNO)' : 'Cod fiscal (CUI)', required: true }, f.bind('cif'))),
+            h(Field, Object.assign({ label: 'Adresa de facturare', required: true, autoComplete: 'street-address' }, f.bind('adresa'))),
+            h('div', { className: 'ps-field' },
+              h('label', { className: 'ps-checkbox' }, h('input', { type: 'checkbox', name: 'termeni', checked: !!tc.value, onChange: tc.onChange, 'aria-invalid': tc.error ? 'true' : undefined, 'aria-describedby': tc.error ? 'term-err' : undefined }),
+                h('span', null, 'Am citit și accept ', h('a', { href: '#termeni', className: 'ps-accent' }, 'Termenii și condițiile'), ' și ', h('a', { href: '#confidentialitate', className: 'ps-accent' }, 'Politica de confidențialitate'), '.')),
+              tc.error ? h('p', { className: 'ps-error', id: 'term-err', role: 'alert' }, tc.error) : null),
+            h('label', { className: 'ps-checkbox' }, h('input', { type: 'checkbox', name: 'marketing', checked: !!mk.value, onChange: mk.onChange }), h('span', null, 'Opțional: doresc să primesc comunicări comerciale de la Pulsar Social.')),
+            h(Button, { type: 'submit', full: true }, 'Continuă către plata securizată'),
+            msg ? h('p', { className: 'ps-success', role: 'status' }, msg) : null,
+            h('p', { className: 'ps-small' }, 'Datele cardului se introduc exclusiv pe pagina securizată Stripe. Website-ul nu le stochează.')))));
+  }
+
+  var STATUS = {
+    confirmed: { icon: 'check', bg: 'var(--neon-soft)', fg: 'var(--neon)', title: 'Bine ai venit la Pulsar Social!', text: 'Plata ta a fost confirmată. Ai făcut primul pas către o comunicare digitală mai organizată și mai constantă.' },
+    pending: { icon: 'hourglass', bg: 'rgba(255,200,87,.14)', fg: 'var(--warning)', title: 'Plata este în curs de verificare.', text: 'Vei primi confirmarea după finalizarea procesării.' },
+    failed: { icon: 'cross', bg: 'rgba(255,138,128,.14)', fg: 'var(--danger)', title: 'Plata nu a putut fi finalizată.', text: 'Verifică informațiile sau încearcă din nou.' },
+    canceled: { icon: 'cross', bg: 'var(--surface-raised)', fg: 'var(--ink-muted)', title: 'Plata a fost anulată.', text: 'Nu s-a efectuat nicio debitare. Poți reveni la verificarea comenzii.' }
+  };
+  function PaymentStatus(p) {
+    var s = STATUS[p.status] || STATUS.pending, o = p.order || {};
+    return h('section', { className: 'ps-status', 'aria-live': 'polite' },
+      h('span', { className: 'ps-status-icon', style: { background: s.bg, color: s.fg } }, h(Icon, { name: s.icon })),
+      h('h2', { className: 'ps-h2' }, s.title),
+      h('p', { className: 'ps-lead' }, s.text),
+      p.status === 'confirmed' ? h('div', { className: 'ps-panel', style: { width: '100%', textAlign: 'left' } },
+        h('dl', { className: 'ps-dl' },
+          h('dt', null, 'Pachetul achiziționat'), h('dd', null, o.pkg || '—'),
+          h('dt', null, 'Suma confirmată'), h('dd', null, o.amount || '—'),
+          h('dt', null, 'Numărul comenzii'), h('dd', null, o.id || '—'),
+          h('dt', null, 'E-mail asociat'), h('dd', null, o.email || '—')),
+        h('p', { className: 'ps-small', style: { marginTop: 16 } }, 'Următorii pași: completezi informațiile despre afacere, echipa Pulsar Social le analizează și te contactează pentru stabilirea direcției.')) : null,
+      p.status === 'confirmed' ? h(Button, { href: p.onboardingHref || '#initiere' }, 'Completează informațiile despre afacerea ta') : null,
+      p.status === 'failed' || p.status === 'canceled' ? h(Button, { onClick: p.onRetry, href: p.onRetry ? undefined : '#verificare' }, 'Revino la verificarea comenzii') : null);
+  }
+
+  function OnboardingForm() {
+    var f = useForm({ afacere: '', domeniu: '', produse: '', public: '', obiective: '', site: '', profiluri: '', diferentiatori: '', preferinte: '', observatii: '', fisiere: '' });
+    var d = useState(false), done = d[0], setDone = d[1];
+    var fe = useState(null), fileErr = fe[0], setFileErr = fe[1];
+    function onFiles(ev) {
+      var bad = Array.prototype.filter.call(ev.target.files || [], function (x) { return !/\.(png|jpe?g|svg|pdf|webp)$/i.test(x.name) || x.size > 10 * 1024 * 1024; });
+      setFileErr(bad.length ? 'Acceptăm PNG, JPG, SVG, WebP sau PDF, de maximum 10 MB fiecare. Verifică: ' + bad.map(function (x) { return x.name; }).join(', ') : null);
+    }
+    function submit(ev) {
+      ev.preventDefault();
+      var er = {};
+      ['afacere', 'domeniu', 'produse', 'public', 'obiective'].forEach(function (k) { if (!f.v[k].trim()) er[k] = 'Acest câmp este necesar pentru pregătirea direcției de comunicare.'; });
+      f.setErr(er);
+      if (Object.keys(er).length || fileErr) return;
+      track('onboarding_completed');
+      setDone(true);
+    }
+    if (done) return h('div', { className: 'ps-success', role: 'status' }, 'Informațiile tale au fost înregistrate. Echipa Pulsar Social va analiza datele și te va contacta pentru stabilirea următorilor pași.');
+    return h('form', { className: 'ps-form', noValidate: true, onSubmit: submit, onFocus: function () { track('onboarding_started'); }, 'aria-labelledby': 'onb-title' },
+      h('div', { className: 'ps-sh', style: { marginBottom: 8 } }, h('h2', { className: 'ps-h2', id: 'onb-title' }, 'Hai să cunoaștem afacerea ta.'), h('p', { className: 'ps-lead' }, 'Informațiile de mai jos ne ajută să pregătim direcția de comunicare și să începem colaborarea.')),
+      h('div', { className: 'ps-grid ps-g2' }, h(Field, Object.assign({ label: 'Denumirea afacerii', required: true }, f.bind('afacere'))), h(Field, Object.assign({ label: 'Domeniul de activitate', required: true }, f.bind('domeniu')))),
+      h(Field, Object.assign({ label: 'Produsele și serviciile principale', type: 'textarea', required: true }, f.bind('produse'))),
+      h('div', { className: 'ps-grid ps-g2' }, h(Field, Object.assign({ label: 'Publicul țintă', type: 'textarea', required: true }, f.bind('public'))), h(Field, Object.assign({ label: 'Obiectivele comunicării', type: 'textarea', required: true }, f.bind('obiective')))),
+      h('div', { className: 'ps-grid ps-g2' }, h(Field, Object.assign({ label: 'Site-ul companiei', type: 'url', placeholder: 'https://' }, f.bind('site'))), h(Field, Object.assign({ label: 'Profilurile social media existente', hint: 'Doar legăturile publice. Nu trimite parole prin formular.' }, f.bind('profiluri')))),
+      h(Field, Object.assign({ label: 'Principalii diferențiatori', type: 'textarea' }, f.bind('diferentiatori'))),
+      h('div', { className: 'ps-grid ps-g2' }, h(Field, Object.assign({ label: 'Preferințe privind comunicarea', type: 'textarea' }, f.bind('preferinte'))), h(Field, Object.assign({ label: 'Observații suplimentare', type: 'textarea' }, f.bind('observatii')))),
+      h('div', { className: 'ps-field' }, h('label', { className: 'ps-label', htmlFor: 'f-fisiere' }, 'Logo și documente de identitate vizuală', h('span', { className: 'ps-opt' }, ' (opțional)')),
+        h('input', { id: 'f-fisiere', type: 'file', multiple: true, className: 'ps-input', accept: '.png,.jpg,.jpeg,.svg,.webp,.pdf', onChange: onFiles, 'aria-describedby': 'f-fisiere-hint' + (fileErr ? ' f-fisiere-err' : '') }),
+        h('p', { className: 'ps-hint', id: 'f-fisiere-hint' }, 'PNG, JPG, SVG, WebP sau PDF, maximum 10 MB fiecare. Disponibil după configurarea stocării securizate.'),
+        fileErr ? h('p', { className: 'ps-error', id: 'f-fisiere-err', role: 'alert' }, fileErr) : null),
+      h('div', null, h(Button, { type: 'submit' }, 'Trimite informațiile pentru inițierea colaborării')));
+  }
+
+  function Footer() {
+    return h('footer', { className: 'ps-footer' },
+      h('div', { className: 'ps-wrap' },
+        h('div', { className: 'ps-footer-grid' },
+          h('div', { style: { display: 'grid', gap: 12, alignContent: 'start' } }, h(Logo, null), h('p', { className: 'ps-muted' }, 'Conținut cu ritm. Strategie cu direcție.'), h('p', { className: 'ps-small' }, 'România | Republica Moldova')),
+          h('nav', { 'aria-label': 'Legături utile' }, h('ul', null,
+            h('li', null, h('a', { href: '#discutie' }, 'Contact')),
+            h('li', null, h('a', { href: '#confidentialitate' }, 'Politica de confidențialitate')),
+            h('li', null, h('a', { href: '#termeni' }, 'Termeni și condiții')))),
+          h('nav', { 'aria-label': 'Abonamente' }, h('ul', null,
+            h('li', null, h('a', { href: '#conditii-abonament' }, 'Condițiile abonamentelor')),
+            h('li', null, h('a', { href: '#anulare' }, 'Politica de anulare')),
+            h('li', null, h('a', { href: '#gestionare' }, 'Gestionarea abonamentului'))))),
+        h('p', { className: 'ps-legal' }, 'Datele juridice și fiscale ale companiei (denumire, CUI/IDNO, sediu, contact) se completează după confirmare. © Pulsar Social.')));
+  }
+
+  /* ---------- Pagina de vânzare completă ---------- */
+  var PAINS = [
+    ['clock', 'Publici atunci când ai timp, nu conform unei strategii.'],
+    ['idea', 'Nu știi întotdeauna ce conținut să creezi.'],
+    ['mirror', 'Prezența online nu reflectă calitatea afacerii tale.'],
+    ['question', 'Investești timp în postări, dar nu știi ce rezultate produc.'],
+    ['flat', 'Comunitatea online stagnează.'],
+    ['people', 'Nu ai resursele necesare pentru o comunicare constantă.']
+  ];
+  var SERVICES = [
+    ['strategy', 'Strategie de comunicare', 'Definim direcția, publicul, mesajele principale și tipurile de conținut relevante pentru afacerea ta.'],
+    ['content', 'Producție de conținut', 'Transformăm strategia în materiale adaptate identității brandului și intereselor audienței tale.'],
+    ['admin', 'Administrare social media', 'Organizăm și menținem ritmul comunicării, conform nivelului de servicii ales.'],
+    ['analysis', 'Analiză și optimizare', 'Evaluăm rezultatele disponibile și ajustăm direcția de comunicare, conform serviciilor contractate.']
+  ];
+  var PROCESS = [
+    { title: 'Înțelegem afacerea', text: 'Analizăm activitatea, publicul, poziționarea și obiectivele de comunicare.' },
+    { title: 'Stabilim direcția', text: 'Identificăm mesajele, temele și abordarea potrivită afacerii tale.' },
+    { title: 'Punem strategia în practică', text: 'Planificăm, producem și administrăm conținutul, conform pachetului ales.' },
+    { title: 'Analizăm și ajustăm', text: 'Evaluăm rezultatele disponibile și identificăm oportunitățile de îmbunătățire.' }
+  ];
+  var BENEFITS = [
+    ['time', 'Mai mult timp pentru afacerea ta', 'Reduci timpul alocat gestionării conținutului și te concentrezi asupra activităților care necesită implicarea ta directă.'],
+    ['align', 'O comunicare coerentă', 'Mesajele, conținutul și identitatea vizuală urmăresc aceeași direcție.'],
+    ['pulse', 'O prezență online constantă', 'Comunicarea nu mai depinde exclusiv de timpul disponibil sau de inspirația de moment.'],
+    ['target', 'Conținut relevant pentru publicul tău', 'Materialele sunt construite în jurul afacerii și al nevoilor audienței, nu prin aplicarea unor șabloane generice.'],
+    ['analysis', 'Decizii mai bine fundamentate', 'Analiza rezultatelor, acolo unde este inclusă în pachet, oferă informații pentru ajustarea comunicării.']
+  ];
+  var BUY_STEPS = [
+    { icon: 'target', num: '01', title: 'Alegi pachetul potrivit.' },
+    { icon: 'card', num: '02', title: 'Verifici comanda și finalizezi plata online.' },
+    { icon: 'mail', num: '03', title: 'Primești confirmarea și instrucțiunile de inițiere.' },
+    { icon: 'form', num: '04', title: 'Transmiți informațiile necesare pentru începerea colaborării.' }
+  ];
+  var FAQ = [
+    { q: 'Nu știu ce pachet să aleg. Cum procedez?', a: 'Compară cele trei niveluri de servicii. Dacă ai nevoie de clarificări, poți solicita o discuție cu echipa Pulsar Social înainte de achiziție.' },
+    { q: 'Pot colabora cu voi dacă afacerea mea este la început?', a: 'Da. Pachetul START este destinat afacerilor care au nevoie de o prezență de bază, constantă și profesionistă.' },
+    { q: 'Dacă am deja conturi active în social media?', a: 'Putem porni de la prezența ta actuală și adapta direcția de comunicare la obiectivele afacerii.' },
+    { q: 'Trebuie să creez singur conținutul?', a: 'Nivelul de implicare al echipei tale depinde de pachetul ales. Responsabilitățile sunt stabilite înainte de începerea colaborării.' },
+    { q: 'Îmi garantați un anumit număr de urmăritori?', a: 'Nu. Creșterea organică depinde de domeniul de activitate, audiență, calitatea conținutului și comportamentul platformelor.' },
+    { q: 'Cum achiziționez un pachet?', a: 'Selectezi pachetul dorit, verifici comanda și condițiile comerciale, completezi informațiile necesare și finalizezi plata online.' },
+    { q: 'Ce se întâmplă după plată?', a: 'După confirmarea plății primești instrucțiunile pentru completarea formularului de inițiere. Echipa Pulsar Social analizează informațiile și stabilește următorii pași.' }
+  ];
+  /* Întrebări pregătite; rămân ascunse până la confirmarea răspunsurilor: facturare, TVA, reînnoire, anulare, rambursări, durată minimă, începerea serviciilor. */
+
+  function PhotoSlot(p) {
+    return h('div', { className: 'ps-photo', role: 'img', 'aria-label': p.alt },
+      h('svg', { viewBox: '0 0 400 320', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': 'true' },
+        h('ellipse', { cx: 300, cy: 90, rx: 160, ry: 70, fill: 'none', stroke: '#2A2A2A', strokeWidth: 1.5 }),
+        h('ellipse', { cx: 300, cy: 90, rx: 100, ry: 130, fill: 'none', stroke: '#2A2A2A', strokeWidth: 1.5, transform: 'rotate(-30 300 90)' }),
+        h('circle', { cx: 200, cy: 60, r: 4, fill: '#B6FF00' })),
+      h('span', null, h('b', { style: { color: 'var(--ink-muted)', display: 'block', marginBottom: 6 } }, 'Spațiu pentru fotografie'), p.brief));
+  }
+
+  function SalesPage(p) {
+    p = p || {};
+    var ROUTES = { verificare: 'checkout', 'plata-confirmata': 'confirmed', 'plata-in-asteptare': 'pending', 'plata-esuata': 'failed', 'plata-anulata': 'canceled', initiere: 'onboarding' };
+    function fromHash() { try { return ROUTES[(window.location.hash || '').slice(1)] || 'page'; } catch (e) { return 'page'; } }
+    var v = useState(p.initialView || fromHash()), view = v[0], setView = v[1];
+    var s = useState(p.initialPackage || 'growth'), pkg = s[0], setPkg = s[1];
+    useEffect(function () {
+      function onHash() { setView(fromHash()); }
+      window.addEventListener('hashchange', onHash);
+      return function () { window.removeEventListener('hashchange', onHash); };
+    }, []);
+    useEffect(function () {
+      try { var id = window.location.hash.slice(1), el = id && document.getElementById(id); if (el) el.scrollIntoView(); else window.scrollTo(0, 0); } catch (e) {}
+    }, [view]);
+    function go(hash) { try { window.location.hash = hash; } catch (e) {} }
+    function choose(id) { setPkg(id); if (fromHash() === 'checkout') setView('checkout'); else go('verificare'); }
+    var STATUS_VIEWS = { confirmed: 1, pending: 1, failed: 1, canceled: 1 };
+    function flowNote(t) { return h('p', { className: 'ps-tag ps-tag-warn', style: { margin: '0 auto 32px', display: 'flex', width: 'fit-content', maxWidth: '100%', whiteSpace: 'normal', textAlign: 'center' } }, t); }
+    var body;
+    if (view === 'checkout') body = h(OrderReview, { key: pkg, packageId: pkg, onBack: function () { go('pachete'); } });
+    else if (STATUS_VIEWS[view]) body = h('section', { className: 'ps-section', style: { paddingTop: 48 } }, h('div', { className: 'ps-wrap' },
+      flowNote('Previzualizare: pagina afișată după răspunsul Stripe. În producție, starea vine exclusiv din confirmarea serverului.'),
+      h(PaymentStatus, { status: view, order: { pkg: 'Din comanda confirmată', amount: 'Confirmată de Stripe', id: 'Generat de server', email: 'Din comandă' }, onboardingHref: '#initiere' })));
+    else if (view === 'onboarding') body = h('section', { className: 'ps-section', style: { paddingTop: 48 } }, h('div', { className: 'ps-wrap' },
+      flowNote('Previzualizare: în producție, formularul se deschide doar printr-o legătură securizată, asociată unei comenzi confirmate.'),
+      h('div', { className: 'ps-panel' }, h(OnboardingForm))));
+
+    var page = h(Fragment, null,
+      h(Hero),
+
+      h('section', { className: 'ps-section', 'aria-labelledby': 'problema' },
+        h('div', { className: 'ps-wrap' },
+          h('div', { className: 'ps-split', style: { marginBottom: 48 } },
+            h('div', { style: { display: 'grid', gap: 16 } },
+              h('h2', { className: 'ps-h2', id: 'problema' }, 'Știi că social media este importantă. Dar cine se ocupă de ea?'),
+              h('p', { className: 'ps-lead' }, 'Ai o afacere de administrat. Clienți de servit. Proiecte de coordonat.'),
+              h('p', { className: 'ps-lead' }, 'Între toate aceste responsabilități, comunicarea în social media ajunge adesea pe ultimul loc.')),
+            h(PhotoSlot, { alt: 'Spațiu rezervat pentru fotografia unui antreprenor la birou, între laptop, telefon și documente de lucru.', brief: 'Antreprenor într-un birou modern, lumină naturală, laptop, telefon și documente. Transmite lipsa timpului, fără dramatizare.' })),
+          h('div', { className: 'ps-grid ps-g3' }, PAINS.map(function (x, i) {
+            return h('div', { key: i, className: 'ps-card ps-pain' }, h('span', { className: 'ps-icon' }, h(Icon, { name: x[0] })), h('p', null, x[1]));
+          })),
+          h('div', { style: { marginTop: 40, display: 'grid', gap: 12, maxWidth: 760 } },
+            h('p', { className: 'ps-lead' }, 'Problema nu este întotdeauna lipsa ideilor. De multe ori, problema este lipsa unui sistem care să transforme ideile în acțiuni constante.'),
+            h('p', { className: 'ps-quote' }, 'Mai puțină improvizație. ', h('span', { className: 'ps-accent' }, 'Mai multă direcție.'))))),
+
+      h('section', { className: 'ps-section ps-section-alt', id: 'servicii', 'aria-labelledby': 'servicii-t' },
+        h('div', { className: 'ps-wrap' },
+          h('div', { className: 'ps-split', style: { marginBottom: 48 } },
+            h(SectionHeader, { id: 'servicii-t', eyebrow: 'SOLUȚIA', title: 'Un partener care conectează strategia cu execuția.', intro: 'Pulsar Social nu înseamnă doar publicarea unor postări. Construim comunicarea digitală în jurul afacerii tale, al publicului și al obiectivelor pe care dorești să le atingi.' }),
+            h(PhotoSlot, { alt: 'Spațiu rezervat pentru fotografia unei echipe de marketing digital care analizează strategia și planifică conținutul.', brief: 'Echipă de marketing digital: analiza strategiei, planificare, producție, evaluare. Fotografie realistă. Persoanele nu se prezintă drept echipa Pulsar Social.' })),
+          h('div', { className: 'ps-grid ps-g4' }, SERVICES.map(function (x) { return h(FeatureCard, { key: x[1], icon: x[0], title: x[1], text: x[2] }); })),
+          h('p', { className: 'ps-quote', style: { marginTop: 40 } }, 'Nu publicăm doar pentru prezență. ', h('span', { className: 'ps-accent' }, 'Publicăm cu un scop.')))),
+
+      h('section', { className: 'ps-section', id: 'proces', 'aria-labelledby': 'proces-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'proces-t', eyebrow: 'CUM LUCRĂM', title: 'Cum transformăm strategia în acțiune.' }),
+          h(ProcessSteps, { steps: PROCESS }),
+          h('p', { className: 'ps-note' }, 'Nivelul intervenției depinde de pachetul contractat.'),
+          h('div', { style: { marginTop: 24 } }, h(Button, { variant: 'secondary', href: '#pachete' }, 'Descoperă pachetele')))),
+
+      h('section', { className: 'ps-section ps-section-alt', 'aria-labelledby': 'beneficii-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'beneficii-t', eyebrow: 'BENEFICII', title: 'Ce câștigi prin colaborarea cu Pulsar Social?' }),
+          h('div', { className: 'ps-grid ps-g3' }, BENEFITS.map(function (x) { return h(FeatureCard, { key: x[1], icon: x[0], title: x[1], text: x[2] }); })))),
+
+      h('section', { className: 'ps-section', 'aria-labelledby': 'portofoliu-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'portofoliu-t', eyebrow: 'PORTOFOLIU', title: 'Conținutul trebuie să reflecte identitatea afacerii tale.', intro: 'Fiecare afacere are propriul public, propriile obiective și propriul mod de a comunica. De aceea, construim strategii și conținut adaptate contextului fiecărui client.' }),
+          h('div', { className: 'ps-grid ps-g4' }, ['Postare', 'Material video', 'Plan editorial', 'Raport'].map(function (t) {
+            return h('figure', { key: t, style: { margin: 0, display: 'grid', gap: 10 } },
+              h('div', { className: 'ps-demo', role: 'img', 'aria-label': 'Exemplu demonstrativ de conținut: ' + t.toLowerCase() + '.' }, h('div', { className: 'ps-demo-line', style: { width: '50%' } }), h('div', { className: 'ps-demo-media' }), h('div', { className: 'ps-demo-line', style: { width: '75%' } })),
+              h('figcaption', null, h('span', { className: 'ps-tag' }, 'Exemplu demonstrativ de conținut'), h('p', { className: 'ps-small', style: { marginTop: 6 } }, t)));
+          })),
+          h('p', { className: 'ps-small', style: { marginTop: 24 } }, 'Studiile de caz și testimonialele se publică numai după obținerea dovezilor reale, cu acordul clienților.'))),
+
+      h('section', { className: 'ps-section ps-section-alt', id: 'pachete', 'aria-labelledby': 'pachete-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'pachete-t', center: true, eyebrow: 'PACHETE', title: 'Trei pachete. Trei niveluri de colaborare.', intro: 'Alege nivelul de colaborare potrivit etapei în care se află afacerea ta.' }),
+          h('div', { className: 'ps-packages' }, PACKAGES.map(function (k) { return h(PackageCard, { key: k.id, pkg: k, onSelect: choose }); })),
+          h('div', { className: 'ps-after-pkgs' },
+            h('p', { className: 'ps-quote' }, 'Nu trebuie să alegi cel mai scump pachet. ', h('span', { className: 'ps-accent' }, 'Trebuie să alegi pachetul potrivit afacerii tale.')),
+            h('p', { className: 'ps-muted' }, 'Ai nevoie de clarificări? ', h('a', { className: 'ps-btn-link', href: '#discutie' }, 'Solicită o discuție inițială.'))),
+          h(ComparisonTable))),
+
+      h('section', { className: 'ps-section', 'aria-labelledby': 'achizitie-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'achizitie-t', eyebrow: 'ACHIZIȚIE', title: 'De la alegerea pachetului la începerea colaborării.' }),
+          h(ProcessSteps, { steps: BUY_STEPS }),
+          h('p', { className: 'ps-note' }, 'După confirmarea plății, vei primi prin e-mail instrucțiunile necesare pentru începerea colaborării cu echipa Pulsar Social.'))),
+
+      h('section', { className: 'ps-section ps-section-alt', 'aria-labelledby': 'potrivire-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'potrivire-t', eyebrow: 'CALIFICARE', title: 'Este Pulsar Social potrivit pentru afacerea ta?' }),
+          h('div', { className: 'ps-grid ps-g2' },
+            h('div', { className: 'ps-card ps-fit-col' }, h('h3', { className: 'ps-h3' }, 'Colaborarea este potrivită dacă:'),
+              h('ul', { className: 'ps-check' }, ['Dorești o comunicare organizată și constantă.', 'Vrei să construiești o audiență relevantă.', 'Preferi strategii adaptate afacerii.', 'Dorești să delegi activitățile de social media.'].map(function (t) { return h('li', { key: t }, t); }))),
+            h('div', { className: 'ps-card ps-fit-col' }, h('h3', { className: 'ps-h3' }, 'Colaborarea nu este potrivită dacă urmărești exclusiv:'),
+              h('ul', { className: 'ps-check ps-check-no' }, ['Cumpărarea de urmăritori.', 'Viralizarea garantată.', 'Rezultate comerciale peste noapte.', 'Promisiuni care nu pot fi susținute prin date.'].map(function (t) { return h('li', { key: t }, t); })))),
+          h('p', { className: 'ps-quote', style: { marginTop: 40 } }, 'Construim comunicarea digitală prin ', h('span', { className: 'ps-accent' }, 'strategie, constanță și adaptare.')))),
+
+      h('section', { className: 'ps-section', id: 'intrebari', 'aria-labelledby': 'faq-t' },
+        h('div', { className: 'ps-wrap' },
+          h(SectionHeader, { id: 'faq-t', center: true, eyebrow: 'ÎNTREBĂRI FRECVENTE', title: 'Răspunsuri înainte de decizie.' }),
+          h(Accordion, { items: FAQ }))),
+
+      h('section', { className: 'ps-section', style: { paddingTop: 0 }, 'aria-labelledby': 'final-t' },
+        h('div', { className: 'ps-wrap' },
+          h('div', { className: 'ps-final' },
+            h('svg', { viewBox: '0 0 1200 520', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': 'true' },
+              h('ellipse', { cx: 1080, cy: 80, rx: 300, ry: 120, fill: 'none', stroke: '#B6FF00', strokeOpacity: .25, strokeWidth: 1.5 }),
+              h('ellipse', { cx: 1080, cy: 80, rx: 200, ry: 260, fill: 'none', stroke: '#B6FF00', strokeOpacity: .15, strokeWidth: 1.5, transform: 'rotate(-30 1080 80)' }),
+              h('ellipse', { cx: 110, cy: 470, rx: 260, ry: 90, fill: 'none', stroke: '#B6FF00', strokeOpacity: .18, strokeWidth: 1.5 }),
+              h('circle', { cx: 880, cy: 120, r: 5, fill: '#B6FF00' }), h('circle', { cx: 300, cy: 420, r: 4, fill: '#B6FF00', opacity: .7 })),
+            h('h2', { className: 'ps-h2', id: 'final-t', style: { maxWidth: 760 } }, 'Afacerea ta are nevoie de mai mult decât postări ocazionale.'),
+            h('p', { className: 'ps-lead', style: { maxWidth: 640 } }, 'Are nevoie de o direcție clară, de conținut relevant și de o comunicare constantă.'),
+            h('p', { className: 'ps-quote ps-accent' }, 'Transformă intenția într-un plan de acțiune.'),
+            h('div', { className: 'ps-btn-row', style: { justifyContent: 'center', marginTop: 8 } },
+              h(Button, { href: '#pachete' }, 'Alege pachetul și începe colaborarea'),
+              h(Button, { variant: 'secondary', href: '#discutie' }, 'Solicită o discuție inițială')),
+            h('p', { className: 'ps-small', style: { maxWidth: 600 } }, 'Selectează nivelul de servicii potrivit afacerii tale și finalizează plata online. După confirmarea plății, primești instrucțiunile pentru începerea colaborării.')))),
+
+      h('section', { className: 'ps-section ps-section-alt', id: 'discutie', 'aria-labelledby': 'discutie-t' },
+        h('div', { className: 'ps-wrap ps-split', style: { alignItems: 'start' } },
+          h(SectionHeader, { id: 'discutie-t', eyebrow: 'DISCUȚIE INIȚIALĂ', title: 'Hai să identificăm pachetul potrivit afacerii tale.', intro: 'Discuția este opțională. Poți achiziționa direct oricare pachet.' }),
+          h('div', { className: 'ps-panel' }, h(ConsultationForm, { defaultPackage: '' })))));
+
+    return h('div', { className: 'ps', id: 'top' },
+      p.testMode !== false ? h(TestModeBanner, { links: true }) : null,
+      h(Header),
+      h('main', null, view === 'page' ? page : body),
+      h(Footer));
+  }
+
+  var api = { Logo: Logo, Button: Button, Icon: Icon, SectionHeader: SectionHeader, Header: Header, TestModeBanner: TestModeBanner, Hero: Hero, FeatureCard: FeatureCard, ProcessSteps: ProcessSteps, PackageCard: PackageCard, ComparisonTable: ComparisonTable, Accordion: Accordion, Field: Field, ConsultationForm: ConsultationForm, OrderReview: OrderReview, PaymentStatus: PaymentStatus, OnboardingForm: OnboardingForm, Footer: Footer, SalesPage: SalesPage, packages: PACKAGES, comparison: COMPARISON, faq: FAQ, track: track };
+  window.Pulsar = Object.assign(window.Pulsar || {}, api);
+})();
+
+</script>
+<script>
+{ const P = window.Pulsar; P.track('page_view'); ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(P.SalesPage)); }
+</script>
+</body>
+</html>
